@@ -75,6 +75,8 @@ Es muy simple:
 
 El macro pad tiene su propia carcasa, para imprimir en casa.
 
+> 📂 **Los archivos para imprimir están en la carpeta [`3mf`](3mf/).** Descargalos desde ahí y abrilos directamente en tu laminador (Bambu Studio, Orca Slicer, PrusaSlicer, etc.).
+
 <div align="center">
   <img src="images/impresion-3d-piezas.png" alt="Piezas para imprimir: caja, teclas y tapa inferior" width="750">
 </div>
@@ -127,6 +129,7 @@ Las tapas de las teclas llevan iconos para identificar cada función de un vista
 📦 macro-pad
  ┣ 📂 macropad
  ┃ ┗ 📜 macropad.ino      ← el código para la Pico
+ ┣ 📂 3mf                  ← archivos para imprimir en 3D
  ┣ 📂 images
  ┃ ┣ 🖼️ esquematico.png
  ┃ ┣ 🖼️ impresion-3d-piezas.png
